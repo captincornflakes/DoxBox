@@ -1,4 +1,4 @@
-# OutedRight Gallery Site
+# DoxBox Gallery Site
 
 A comprehensive PHP/Bootstrap-powered image gallery and moderation platform with advanced security features, community notes system, and comprehensive admin controls for privacy-focused content management.
 
