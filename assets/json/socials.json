@@ -1,0 +1,282 @@
+[
+    {
+        "name": "Facebook",
+        "platform": "facebook",
+        "url": "https://facebook.com/",
+        "placeholder": "Facebook username or URL",
+        "icon": "fab fa-facebook-f",
+        "color": "#1877f2"
+    },
+    {
+        "name": "Instagram",
+        "platform": "instagram",
+        "url": "https://instagram.com/",
+        "placeholder": "Instagram username or URL",
+        "icon": "fab fa-instagram",
+        "color": "#E4405F"
+    },
+    {
+        "name": "Twitter/X",
+        "platform": "twitter",
+        "url": "https://twitter.com/",
+        "placeholder": "Twitter/X username or URL",
+        "icon": "fab fa-twitter",
+        "color": "#1DA1F2"
+    },
+    {
+        "name": "LinkedIn",
+        "platform": "linkedin",
+        "url": "https://linkedin.com/in/",
+        "placeholder": "LinkedIn profile URL",
+        "icon": "fab fa-linkedin-in",
+        "color": "#0077B5"
+    },
+    {
+        "name": "YouTube",
+        "platform": "youtube",
+        "url": "https://youtube.com/@",
+        "placeholder": "YouTube channel URL",
+        "icon": "fab fa-youtube",
+        "color": "#FF0000"
+    },
+    {
+        "name": "TikTok",
+        "platform": "tiktok",
+        "url": "https://tiktok.com/@",
+        "placeholder": "TikTok username or URL",
+        "icon": "fab fa-tiktok",
+        "color": "#000000"
+    },
+    {
+        "name": "Snapchat",
+        "platform": "snapchat",
+        "url": "https://snapchat.com/add/",
+        "placeholder": "Snapchat username",
+        "icon": "fab fa-snapchat-ghost",
+        "color": "#FFFC00"
+    },
+    {
+        "name": "Pinterest",
+        "platform": "pinterest",
+        "url": "https://pinterest.com/",
+        "placeholder": "Pinterest username or URL",
+        "icon": "fab fa-pinterest-p",
+        "color": "#BD081C"
+    },
+    {
+        "name": "Reddit",
+        "platform": "reddit",
+        "url": "https://reddit.com/user/",
+        "placeholder": "Reddit username or URL",
+        "icon": "fab fa-reddit-alien",
+        "color": "#FF4500"
+    },
+    {
+        "name": "Discord",
+        "platform": "discord",
+        "url": "https://discord.com/users/",
+        "placeholder": "Discord username or invite link",
+        "icon": "fab fa-discord",
+        "color": "#5865F2"
+    },
+    {
+        "name": "Twitch",
+        "platform": "twitch",
+        "url": "https://twitch.tv/",
+        "placeholder": "Twitch username or URL",
+        "icon": "fab fa-twitch",
+        "color": "#9146FF"
+    },
+    {
+        "name": "GitHub",
+        "platform": "github",
+        "url": "https://github.com/",
+        "placeholder": "GitHub username or URL",
+        "icon": "fab fa-github",
+        "color": "#181717"
+    },
+    {
+        "name": "WhatsApp",
+        "platform": "whatsapp",
+        "url": "https://wa.me/",
+        "placeholder": "WhatsApp number (with country code)",
+        "icon": "fab fa-whatsapp",
+        "color": "#25D366"
+    },
+    {
+        "name": "Telegram",
+        "platform": "telegram",
+        "url": "https://t.me/",
+        "placeholder": "Telegram username or URL",
+        "icon": "fab fa-telegram-plane",
+        "color": "#0088cc"
+    },
+    {
+        "name": "Spotify",
+        "platform": "spotify",
+        "url": "https://open.spotify.com/user/",
+        "placeholder": "Spotify profile URL",
+        "icon": "fab fa-spotify",
+        "color": "#1DB954"
+    },
+    {
+        "name": "SoundCloud",
+        "platform": "soundcloud",
+        "url": "https://soundcloud.com/",
+        "placeholder": "SoundCloud username or URL",
+        "icon": "fab fa-soundcloud",
+        "color": "#FF5500"
+    },
+    {
+        "name": "Vimeo",
+        "platform": "vimeo",
+        "url": "https://vimeo.com/",
+        "placeholder": "Vimeo username or URL",
+        "icon": "fab fa-vimeo-v",
+        "color": "#1ab7ea"
+    },
+    {
+        "name": "Behance",
+        "platform": "behance",
+        "url": "https://behance.net/",
+        "placeholder": "Behance username or URL",
+        "icon": "fab fa-behance",
+        "color": "#1769ff"
+    },
+    {
+        "name": "Dribbble",
+        "platform": "dribbble",
+        "url": "https://dribbble.com/",
+        "placeholder": "Dribbble username or URL",
+        "icon": "fab fa-dribbble",
+        "color": "#ea4c89"
+    },
+    {
+        "name": "Medium",
+        "platform": "medium",
+        "url": "https://medium.com/@",
+        "placeholder": "Medium username or URL",
+        "icon": "fab fa-medium-m",
+        "color": "#00ab6c"
+    },
+    {
+        "name": "Tumblr",
+        "platform": "tumblr",
+        "url": "https://tumblr.com/blog/",
+        "placeholder": "Tumblr blog name or URL",
+        "icon": "fab fa-tumblr",
+        "color": "#001935"
+    },
+    {
+        "name": "Flickr",
+        "platform": "flickr",
+        "url": "https://flickr.com/people/",
+        "placeholder": "Flickr username or URL",
+        "icon": "fab fa-flickr",
+        "color": "#0063dc"
+    },
+    {
+        "name": "DeviantArt",
+        "platform": "deviantart",
+        "url": "https://deviantart.com/",
+        "placeholder": "DeviantArt username or URL",
+        "icon": "fab fa-deviantart",
+        "color": "#05cc47"
+    },
+    {
+        "name": "Stack Overflow",
+        "platform": "stackoverflow",
+        "url": "https://stackoverflow.com/users/",
+        "placeholder": "Stack Overflow profile URL",
+        "icon": "fab fa-stack-overflow",
+        "color": "#f48024"
+    },
+    {
+        "name": "Mastodon",
+        "platform": "mastodon",
+        "url": "https://mastodon.social/@",
+        "placeholder": "Mastodon username or instance URL",
+        "icon": "fab fa-mastodon",
+        "color": "#6364FF"
+    },
+    {
+        "name": "BlueSky",
+        "platform": "bluesky",
+        "url": "https://bsky.app/profile/",
+        "placeholder": "BlueSky username or URL",
+        "icon": "fas fa-cloud",
+        "color": "#00A8E8"
+    },
+    {
+        "name": "Threads",
+        "platform": "threads",
+        "url": "https://threads.net/@",
+        "placeholder": "Threads username or URL",
+        "icon": "fab fa-threads",
+        "color": "#000000"
+    },
+    {
+        "name": "OnlyFans",
+        "platform": "onlyfans",
+        "url": "https://onlyfans.com/",
+        "placeholder": "OnlyFans username or URL",
+        "icon": "fas fa-fan",
+        "color": "#00AFF0"
+    },
+    {
+        "name": "Patreon",
+        "platform": "patreon",
+        "url": "https://patreon.com/",
+        "placeholder": "Patreon username or URL",
+        "icon": "fab fa-patreon",
+        "color": "#f96854"
+    },
+    {
+        "name": "Ko-fi",
+        "platform": "kofi",
+        "url": "https://ko-fi.com/",
+        "placeholder": "Ko-fi username or URL",
+        "icon": "fas fa-coffee",
+        "color": "#13C3FF"
+    },
+    {
+        "name": "Etsy",
+        "platform": "etsy",
+        "url": "https://etsy.com/shop/",
+        "placeholder": "Etsy shop name or URL",
+        "icon": "fab fa-etsy",
+        "color": "#F56400"
+    },
+    {
+        "name": "Website/Portfolio",
+        "platform": "website",
+        "url": "",
+        "placeholder": "Personal website or portfolio URL",
+        "icon": "fas fa-globe",
+        "color": "#6c757d"
+    },
+    {
+        "name": "Email",
+        "platform": "email",
+        "url": "mailto:",
+        "placeholder": "Email address",
+        "icon": "fas fa-envelope",
+        "color": "#6c757d"
+    },
+    {
+        "name": "Phone",
+        "platform": "phone",
+        "url": "tel:",
+        "placeholder": "Phone number",
+        "icon": "fas fa-phone",
+        "color": "#6c757d"
+    },
+    {
+        "name": "Other",
+        "platform": "other",
+        "url": "",
+        "placeholder": "Other social media or contact info",
+        "icon": "fas fa-link",
+        "color": "#6c757d"
+    }
+]

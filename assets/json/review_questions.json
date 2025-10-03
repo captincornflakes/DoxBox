@@ -1,0 +1,32 @@
+[
+  {
+    "question": "Is the content relevant to the site's mission?",
+    "active": true,
+    "score": 25
+  },
+  {
+    "question": "Does the upload contain any private information?",
+    "active": true,
+    "score": -50
+  },
+  {
+    "question": "Is the upload free of hate speech or harassment?",
+    "active": true,
+    "score": 25
+  },
+  {
+    "question": "Does the upload provide useful context or notes?",
+    "active": true,
+    "score": 25
+  },
+  {
+    "question": "Does this content contain any images of children?",
+    "active": true,
+    "score": -50
+  },
+  {
+    "question": "Does this content contain any nudity?",
+    "active": true,
+    "score": -50
+  }
+]

@@ -1,0 +1,8 @@
+<svg width="256" height="256" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="256" height="256" rx="32" fill="#e0e0e0"/>
+  <g opacity="0.5">
+    <circle cx="128" cy="96" r="40" fill="#bdbdbd"/>
+    <rect x="48" y="160" width="160" height="32" rx="16" fill="#bdbdbd"/>
+  </g>
+  <text x="50%" y="230" text-anchor="middle" fill="#888" font-size="24" font-family="Arial, sans-serif">No Image</text>
+</svg>

@@ -1,0 +1,37 @@
+RewriteEngine On
+
+# Only remove .php extension for files in the root directory (not subdirectories)
+RewriteCond %{REQUEST_URI} ^/[^/]+$
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME}\.php -f
+RewriteRule ^([^/]+)$ /$1.php [L]
+
+# Optional: Redirect requests with .php to extensionless (root only)
+RewriteCond %{THE_REQUEST} ^[A-Z]{3,}\s/([^/]+)\.php [NC]
+RewriteRule ^ /%1 [R=301,L]
+
+
+RewriteEngine On
+RewriteBase /
+# Exclude setup.php and testdata.php from being routed to index.php
+RewriteCond %{REQUEST_URI} ^/setup\.php$ [NC,OR]
+RewriteCond %{REQUEST_URI} ^/testdata\.php$ [NC]
+RewriteRule .* - [L]
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME} !-l
+RewriteRule ^ index.php [QSA,L]
+
+# compress text, html, javascript, css, xml:
+AddOutputFilterByType DEFLATE text/plain
+AddOutputFilterByType DEFLATE text/html
+AddOutputFilterByType DEFLATE text/xml
+AddOutputFilterByType DEFLATE text/css
+AddOutputFilterByType DEFLATE application/xml
+AddOutputFilterByType DEFLATE application/xhtml+xml
+AddOutputFilterByType DEFLATE application/rss+xml
+AddOutputFilterByType DEFLATE application/javascript
+AddOutputFilterByType DEFLATE application/x-javascript
+
+
+php_value session.gc_maxlifetime 86400

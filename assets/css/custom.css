@@ -1,0 +1,124 @@
+.fullscreen-modal .modal-body {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    background: transparent;
+}
+.gallery-modal-card {
+    max-width: 540px;
+    width: 100%;
+    margin: 0 auto;
+    box-shadow: 0 0 32px 0 rgba(0,0,0,0.6);
+    border-radius: 1.5rem;
+    padding: 2rem 1.5rem;
+    background: #23272b;
+}
+/* Fullscreen modal for gallery */
+.fullscreen-modal .modal-dialog {
+    margin: 0;
+    max-width: 100vw;
+    width: 100vw;
+    height: 100vh;
+}
+.fullscreen-modal .modal-content {
+    border-radius: 0;
+    height: 100vh;
+    min-height: 100vh;
+    background: #181818;
+}
+.fullscreen-modal .modal-body {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+}
+/* Custom CSS for the gallery site */
+ 
+body {
+    background-color: #f8f9fa;
+}
+
+.card {
+    box-shadow: 0 0.5rem 1.5rem rgba(0,0,0,0.15) !important;
+    border-radius: 1rem;
+}
+
+/* User Manager Button Improvements */
+.user-manager .btn-group .btn {
+    border-radius: 0.25rem !important;
+    margin-right: 2px;
+    transition: all 0.2s ease-in-out;
+}
+
+.user-manager .btn-group .btn:last-child {
+    margin-right: 0;
+}
+
+.user-manager .btn-group .btn:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+
+.user-manager .btn-group .btn i {
+    font-size: 0.875rem;
+}
+
+/* Button color improvements */
+.user-manager .btn-edit-user:hover {
+    background-color: #0d6efd;
+    border-color: #0d6efd;
+    color: white;
+}
+
+.user-manager .btn-ban-user:hover {
+    background-color: #6c757d;
+    border-color: #6c757d;
+    color: white;
+}
+
+.user-manager .btn-delete-user:hover {
+    background-color: #dc3545;
+    border-color: #dc3545;
+    color: white;
+}
+
+.user-manager .btn-toggle-status.btn-outline-warning:hover {
+    background-color: #fd7e14;
+    border-color: #fd7e14;
+    color: white;
+}
+
+.user-manager .btn-toggle-status.btn-outline-success:hover {
+    background-color: #198754;
+    border-color: #198754;
+    color: white;
+}
+
+/* Edit mode buttons */
+.user-manager .btn-save-user {
+    background-color: #198754;
+    border-color: #198754;
+}
+
+.user-manager .btn-save-user:hover {
+    background-color: #157347;
+    border-color: #146c43;
+    transform: translateY(-1px);
+}
+
+/* Table improvements */
+.user-manager .table td {
+    vertical-align: middle;
+    padding: 0.75rem 0.5rem;
+}
+
+.user-manager .editing-mode {
+    background-color: rgba(255, 193, 7, 0.1) !important;
+}
+
+.user-manager .editing-mode td {
+    border-color: #ffc107 !important;
+}
